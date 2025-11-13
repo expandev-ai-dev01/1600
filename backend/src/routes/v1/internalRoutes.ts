@@ -1,0 +1,19 @@
+/**
+ * @summary
+ * Internal (authenticated) API routes configuration.
+ * Handles protected endpoints that require authentication.
+ *
+ * @module routes/v1/internalRoutes
+ */
+
+import { Router } from 'express';
+
+const router = Router();
+
+/**
+ * @rule {be-internal-routes}
+ * Internal routes will be added here as features are implemented
+ * Example: contact management, user profile, etc.
+ */
+
+export default router;
